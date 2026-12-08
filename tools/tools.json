@@ -1798,6 +1798,16 @@
         ]
       },
       {
+        "name": "Koru",
+        "link": "https://www.koru.do",
+        "description": "An open-source notes and documents app that works offline, with free end-to-end encrypted peer-to-peer sync between your devices.",
+        "tags": [
+          "privacy",
+          "encryption",
+          "p2p"
+        ]
+      },
+      {
         "name": "CryptPad",
         "link": "https://cryptpad.fr/",
         "description": "A collaborative suite of encrypted applications.",
